@@ -1,0 +1,12 @@
+[checkpoint]
+family = "Qwen4-35B-A3B-Uncensored"
+ablation = "heretic-orthogonal"
+active_params_b = 3.0
+total_params_b = 35.0
+companion_engram_table = true
+
+[runtime]
+runner = "llama.cpp"
+quant = "UD-Q4_K_M"
+context_length = 262144
+mmap_tables = true

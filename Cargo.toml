@@ -1,0 +1,4 @@
+[package]
+name = "qwen4_uncensored_planner"
+version = "0.4.36"
+edition = "2021"
